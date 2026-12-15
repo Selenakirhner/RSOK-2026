@@ -106,6 +106,14 @@ switch ($action) {
         $appointmentController = new AppointmentController(new AppointmentService(new AppointmentRepository($db)));
         $appointmentController->update();
         break;
+        
+    case 'o_nama':
+        require __DIR__ . '/../views/o_nama.php';
+        break;
+
+    case 'kontakt':
+        require __DIR__ . '/../views/kontakt.php';
+        break;
 
     default:
         require __DIR__ . '/../views/home.php';
